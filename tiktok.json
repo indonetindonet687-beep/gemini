@@ -1,0 +1,27 @@
+{
+  "status": true,
+  "creator": "Ridho",
+  "result": {
+    "success": true,
+    "creator": "LexCode",
+    "cacheId": "bf08b66f-69e1-466c-a2e1-4f7f53e3ddb5",
+    "result": {
+      "username": null,
+      "duration": null,
+      "stats": {
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "shares": null
+      },
+      "type": "video",
+      "video": [],
+      "audio": [],
+      "slides": []
+    },
+    "meta": {
+      "responseTime": "1165ms",
+      "timestamp": 1779730925
+    }
+  }
+}

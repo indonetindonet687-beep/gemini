@@ -1,0 +1,102 @@
+{
+  "status": true,
+  "result": {
+    "total": 10,
+    "query": "Baby Bus",
+    "results": [
+      {
+        "package_id": "com.sinyee.babybus.taxi",
+        "name": "Baby Panda&#39;s School Bus",
+        "developer": "Panda&#39;s School Bus - Apps on Google Play\">",
+        "rating": "4.5",
+        "icon_url": "https://play-lh.googleusercontent.com/QA6Q40ZseGCrM4krzYJOQEln-VXKgnZ__ztqAh6HaHIdouz_9EoyVQyvhwt9x2SL4wo",
+        "description": "3D school bus driving game for kids!",
+        "play_store_url": "https://play.google.com/store/apps/details?id=com.sinyee.babybus.taxi"
+      },
+      {
+        "package_id": "com.sinyee.babybus.kids",
+        "name": "BabyBus Kids: Play &amp; Learn",
+        "developer": "games, role-playing games, cooking games, pet games, and learning games; watch exciting animated videos, and learn and grow with Kiki and Miumiu through fun and play.",
+        "rating": "4.3",
+        "icon_url": "https://play-lh.googleusercontent.com/q4OSsjC1cQ5FF29xIjxu1vsouQruBwXT59zR6zOkVgIWIs1HgTmpNdgu0yHckmRmHQ",
+        "description": "200+ BabyBus Games &amp; 1,000+ Stories for Kids — Play, Learn, and Explore!",
+        "play_store_url": "https://play.google.com/store/apps/details?id=com.sinyee.babybus.kids"
+      },
+      {
+        "package_id": "com.sinyee.babybus.world",
+        "name": "Baby Panda World-Learning Game",
+        "developer": "Panda World-Learning Game - Apps on Google Play\">",
+        "rating": "4.5",
+        "icon_url": "https://play-lh.googleusercontent.com/CJWyEriZ4kyAMMaEm0LIPL8DMg2DVFFYjBMPc7KWOfLp4p_EpAWeBbf6bPKs9nQS1Whkz-INi_78lAQhXRclmQ",
+        "description": "BabyBus games, animations, and kids songs, all in one app!",
+        "play_store_url": "https://play.google.com/store/apps/details?id=com.sinyee.babybus.world"
+      },
+      {
+        "package_id": "com.sinyee.babybus.recommendapp.global",
+        "name": "Baby Panda&#39;s Kids Play",
+        "developer": "Panda&#39;s Kids Play - Apps on Google Play\">",
+        "rating": "4.6",
+        "icon_url": "https://play-lh.googleusercontent.com/s6jH1DlGNk5-8dNjLp0jd8rTFsGlau3IEiWTO-R4USOOn1gxWrtKWRwbH0IR8aeszCIbAPW4gBc_uwgZcTVXEg",
+        "description": "All the Baby Panda Games and BabyBus cartoons that kids love are here!",
+        "play_store_url": "https://play.google.com/store/apps/details?id=com.sinyee.babybus.recommendapp.global"
+      },
+      {
+        "package_id": "com.babybus.overseas.superjojo",
+        "name": "BabyBus TV:Kids Videos &amp; Games",
+        "developer": "kids!\">",
+        "rating": "4.0",
+        "icon_url": "https://play-lh.googleusercontent.com/KgRDifkavSN9DfHdJqpupfFCwFsyLQitc2Ho7ISP9DVJyctArNnjTbUwj2TEDIoErxA",
+        "description": "Plenty of kids songs and animated videos that are beloved by kids!",
+        "play_store_url": "https://play.google.com/store/apps/details?id=com.babybus.overseas.superjojo"
+      },
+      {
+        "package_id": "com.sinyee.babybus.market",
+        "name": "Baby Panda&#39;s Town: My World",
+        "developer": "Panda&#39;s Town: My World - Apps on Google Play\">",
+        "rating": "4.3",
+        "icon_url": "https://play-lh.googleusercontent.com/sDg8LOtJ7DC1dTfYhgfxwIsr6VM8qRIS1kVvLIxt2iHYswUOmHRQXVDjzrmXQxnXJOjF",
+        "description": "Come to Little Panda&#39;s Town and explore the open world!",
+        "play_store_url": "https://play.google.com/store/apps/details?id=com.sinyee.babybus.market"
+      },
+      {
+        "package_id": "com.sinyee.babybus.mathIII",
+        "name": "BabyBus Kids Math Games",
+        "developer": "providing various animations that simulate kids&#39; daily life scenarios. It lets kids to think and observe on their own, and simulates their creativity!",
+        "rating": "4.6",
+        "icon_url": "https://play-lh.googleusercontent.com/VTDuyWmbfEeDCmkoxc-Jar7bHkU8NUSm8F8h0yfTfvN0rluwXLYVcDTp-3tZAG6vz--JJ9VakJIrxRdpp5sHtA",
+        "description": "Learn math through fun math games!",
+        "play_store_url": "https://play.google.com/store/apps/details?id=com.sinyee.babybus.mathIII"
+      },
+      {
+        "package_id": "com.sinyee.babybus.marketII",
+        "name": "Baby Panda&#39;s Town: Mall",
+        "developer": "Panda&#39;s Town: Mall - Apps on Google Play\">",
+        "rating": "4.2",
+        "icon_url": "https://play-lh.googleusercontent.com/WZmgVmMRkk_9Q19uTIz2UQqIkx3LvQU1RjTfHmjqTAn9gjp-Qne-0cy2Kwsr0bvLeA",
+        "description": "Ultimate pretend-play paradise for kids!",
+        "play_store_url": "https://play.google.com/store/apps/details?id=com.sinyee.babybus.marketII"
+      },
+      {
+        "package_id": "com.ailiyong.world.course",
+        "name": "Baby Panda&#39;s Kids School",
+        "developer": "Panda&#39;s Kids School - Apps on Google Play\">",
+        "rating": "4.6",
+        "icon_url": "https://play-lh.googleusercontent.com/ElA78ReyoUX0lvnmNN1BLCeGCJ0qC3wgXBM72iM4BQH-0wz1U2HWh1Ppc8R9qlBycOk",
+        "description": "Enjoy fun science games and cartoons!",
+        "play_store_url": "https://play.google.com/store/apps/details?id=com.ailiyong.world.course"
+      },
+      {
+        "package_id": "com.sinyee.babybus.marketIII",
+        "name": "Baby Panda&#39;s Town: Home",
+        "developer": "Panda&#39;s Town: Home - Apps on Google Play\">",
+        "rating": "4.2",
+        "icon_url": "https://play-lh.googleusercontent.com/M_eFnLXD0YPasJ4vbLRERD1QS3ebpoKeVvT6d_R2bskzCZNlCdsks-flbZ33H3c4lg",
+        "description": "Have a happy time at Town Home!",
+        "play_store_url": "https://play.google.com/store/apps/details?id=com.sinyee.babybus.marketIII"
+      }
+    ]
+  },
+  "creator": "ridho",
+  "author": "ridho",
+  "attribution": "ridho"
+}

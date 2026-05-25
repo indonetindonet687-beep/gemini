@@ -1,0 +1,12 @@
+{
+  "status": false,
+  "creator": "ridho",
+  "result": {
+    "status": false,
+    "code": 500,
+    "msg": "❌ Upstream Error (HTTP 500)",
+    "creator": "Nanzz",
+    "author": "Nanzz",
+    "attribution": "Nanzz"
+  }
+}

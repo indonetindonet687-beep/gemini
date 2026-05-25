@@ -1,0 +1,19 @@
+{
+  "status": true,
+  "author": "ridho",
+  "result": {
+    "status_code": 6,
+    "status_description": "Tidak ada data (No available data)",
+    "sends_to_harmful_sites": false,
+    "installs_malicious_software": false,
+    "is_phishing": false,
+    "contains_malware": false,
+    "uncommon_downloads": false,
+    "last_modified": "1970-01-01T00:00:00.000Z",
+    "scanned_url": "https://example-scam-site.com"
+  },
+  "timestamp": "2026-05-25T17:43:05.692Z",
+  "response_time": "1231ms",
+  "creator": "xemoz",
+  "attribution": "xemoz"
+}

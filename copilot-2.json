@@ -1,0 +1,8 @@
+{
+  "status": true,
+  "creator": "Ridho",
+  "result": {
+    "success": false,
+    "message": "Available models: default, think-deeper, gpt-5"
+  }
+}
